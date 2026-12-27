@@ -1,9 +1,8 @@
-- 👋 Hi, I’m Monica Mohan
-- 👀 I’m interested in developing and governing GeoAI solutions in real-world critical infrastructure.
-- 🌱 I’m currently learning to Responsible AI solutions for driving geospatial transformation of critical infrastructure.
-- Geospatial Stack: Google Earth Engine, ESRI Suite of Products and other open source GIS technologies.
+# Monica Mohan | Geospatial & AI Product Engineering
 
-<!---
-gisbymonica/gisbymonica is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build geospatial products, AI-assisted engineering workflows and responsible GeoAI solutions using ArcGIS, open-source GIS and Python.
+
+## Selected work
+
+- [GeoEvidence](https://github.com/gisbymonica/GeoEvidence): satellite imagery discovery and reproducible surface-change analysis with GeoNeMo and ArcGIS.
+- [ArcGIS JS Migration & Parity Skill](https://github.com/gisbymonica/ArcGISJS-Migration-Skill): an agent skill for verifying application behavior before and after SDK upgrades.
